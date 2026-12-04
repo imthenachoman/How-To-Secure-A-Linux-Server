@@ -521,6 +521,8 @@ SSH is a door into your server. This is especially true if you are opening ports
     **Note**: SSH does not like duplicate contradicting settings. For example, if you have `KbdInteractiveAuthentication no` and then `KbdInteractiveAuthentication yes`, SSH will respect the first one and ignore the second. Your `/etc/ssh/sshd_config` file may already have some of the settings/lines below. To avoid issues you will need to manually go through your `/etc/ssh/sshd_config` file and address any duplicate contradicting settings.
 
 	**Note:** If you are running OpenSSH 9.1 or later, uncomment the `RequiredRSASize 3072` line in the configuration below. This enforces a minimum RSA key size of 3072 bits and will reject smaller RSA keys during authentication. This only affects RSA keys. If you use ED25519 or ECDSA keys, you are not affected. You can check your key type and size with `ssh-keygen -l -f ~/.ssh/id_rsa`. On older OpenSSH versions, leave the line commented out as it will prevent sshd from starting.
+
+	**Note:** The `KexAlgorithms` line from Mozilla's 2019 guidelines below leaves out the post-quantum key exchange methods that OpenSSH has used by default since 9.0. If you are running OpenSSH 9.9 or later, uncomment the post-quantum `KexAlgorithms` line above it. On OpenSSH 8.5 to 9.8, add only `sntrup761x25519-sha512@openssh.com,` to the front of the existing line. You can check your version with `ssh -V`. On older versions, leave it as is: an algorithm name your OpenSSH does not know will prevent sshd from starting, so run `sudo sshd -t` before restarting sshd.
    
     ```
     ########################################################################################################
@@ -532,6 +534,8 @@ SSH is a door into your server. This is especially true if you are opening ports
     HostKey /etc/ssh/ssh_host_rsa_key
     HostKey /etc/ssh/ssh_host_ecdsa_key
 
+    # OpenSSH 9.9 or later: post-quantum hybrid key exchange first. See the note above.
+    # KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512@openssh.com,curve25519-sha256@libssh.org,ecdh-sha2-nistp521,ecdh-sha2-nistp384,ecdh-sha2-nistp256,diffie-hellman-group-exchange-sha256
     KexAlgorithms curve25519-sha256@libssh.org,ecdh-sha2-nistp521,ecdh-sha2-nistp384,ecdh-sha2-nistp256,diffie-hellman-group-exchange-sha256
 
     Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr
