@@ -1530,7 +1530,7 @@ Practical & real Example:
 
 #### Goals
 
-Prevent access to malicious person to access server information when get an a password in force way (assault, gun, ransom, ...). Of course this is helpfull in other situations.
+Prevent access to malicious person to access server information when get an a password in force way (assault, gun, ransom, ...). Of course this is helpful in other situations.
 
 #### References
 
@@ -2327,7 +2327,7 @@ CrowdSec is similar to Fail2Ban in that it monitors the logs of your application
 
 #### How It Works
 
-CrowdSec monitors the logs of your applications (like SSH and Apache) to detect and prevent potential intrusions. It will monitor network traffic/logs and prevent intrusions by blocking suspicious activity (e.g. multiple successive failed connections in a short time-span). Once a malicious IP is detected, it will be added to your local decision list and threat information is shared with CrowdSec to update the Community Blocklist on malicious IP addresses. Once an IP address hits a certain threshold of malicious activity, it will be automatically propogated to all other CrowdSec users to proactively block.
+CrowdSec monitors the logs of your applications (like SSH and Apache) to detect and prevent potential intrusions. It will monitor network traffic/logs and prevent intrusions by blocking suspicious activity (e.g. multiple successive failed connections in a short time-span). Once a malicious IP is detected, it will be added to your local decision list and threat information is shared with CrowdSec to update the Community Blocklist on malicious IP addresses. Once an IP address hits a certain threshold of malicious activity, it will be automatically propagated to all other CrowdSec users to proactively block.
 
 #### Goals
 
@@ -2481,7 +2481,7 @@ By default whilst the Remediation Component is installing it will auto-configure
 The above output can be daunting, but it's a good way to check that the Security Engine is reading logs and the Remediation Component is blocking IP addresses. So a quick breakdown of each section:
 
 - **Acquisition Metrics**: This section shows the logs that the Security Engine is reading and parsing. If you see logs in the `Lines unparsed` column, it means the Security Engine is not able to parse the logs. This could be due to a misconfiguration or the logs are not in the expected format.
-- **Local API Decisions**: This section shows the decisions that the Security Engine has within the datbase. If you see logs in the `Count` column, it means the Security Engine has detected malicious activity and has blocked the IP address.
+- **Local API Decisions**: This section shows the decisions that the Security Engine has within the database. If you see logs in the `Count` column, it means the Security Engine has detected malicious activity and has blocked the IP address.
     - Orgin: This is where the decision came from. In this case, it's from the Central API (CAPI).
 - **Local API Metrics**: This section shows the number of hits to the Local API. This is the API that the Security Engine uses to communicate with the Remediation Component.
 - **Local API Bouncers Metrics**: This section shows the number of hits to the Local API by the Remediation Component.
@@ -2816,7 +2816,7 @@ WIP
     sudo cp --archive /etc/clamav/clamd.conf /etc/clamav/clamd.conf-COPY-$(date +"%Y%m%d%H%M%S")
     ```
     
-1. You can change `clamav-daemon`'s settings by editing the file `/etc/clamav/clamd.conf` or useing `dpkg-reconfigure`:
+1. You can change `clamav-daemon`'s settings by editing the file `/etc/clamav/clamd.conf` or using `dpkg-reconfigure`:
 
     ``` bash
     sudo dpkg-reconfigure clamav-daemon
@@ -3479,7 +3479,7 @@ If your installation uses [`sulogin`](https://linux.die.net/man/8/sulogin) (like
 
 To work around this, you can use the `--force` option for `sulogin`. Some distributions already include this, or some other, workaround.
 
-An alternative to locking the **root** acount is set a long/complicated **root** password and store it in a secured, non-digital format. That way you have it when/if you need it.
+An alternative to locking the **root** account is set a long/complicated **root** password and store it in a secured, non-digital format. That way you have it when/if you need it.
 
 #### Goals
 
