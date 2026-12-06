@@ -120,6 +120,7 @@ There are many guides provided by experts, industry leaders, and the distributio
 - https://wiki.archlinux.org/index.php/Security - many folks have also recommended this one
 - https://securecompliance.co/linux-server-hardening-checklist/
 - [VPS-SECURE](https://github.com/rockballslab/vps-secure) - One-command Ubuntu 24.04 VPS hardening: SSH key-only on 2222, CrowdSec IPS, Endlessh honeypot, UFW with Docker bypass fixed, kernel hardening, AIDE/rkhunter/auditd, Telegram alerts.
+- [SSL Labs TLS Engine MCP](https://www.mcpstamp.com/free-servers/ssllabs-tls-engine-info-mcp/) - Free zero-auth Model Context Protocol server for checking TLS grades, cipher support, and SSL Labs engine details from AI assistants.
 
 ([Table of Contents](#table-of-contents))
 
