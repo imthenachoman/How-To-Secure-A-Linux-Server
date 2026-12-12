@@ -120,6 +120,7 @@ There are many guides provided by experts, industry leaders, and the distributio
 - https://wiki.archlinux.org/index.php/Security - many folks have also recommended this one
 - https://securecompliance.co/linux-server-hardening-checklist/
 - [VPS-SECURE](https://github.com/rockballslab/vps-secure) - One-command Ubuntu 24.04 VPS hardening: SSH key-only on 2222, CrowdSec IPS, Endlessh honeypot, UFW with Docker bypass fixed, kernel hardening, AIDE/rkhunter/auditd, Telegram alerts.
+- [SSH hardening: the checklist that actually matters](https://www.grep.tips/articles/ssh-hardening-checklist) - Four SSH changes in order: key-only login tested from a second session, no root login, AllowUsers, and limits on repeat guesses (MaxAuthTries, LoginGraceTime).
 
 ([Table of Contents](#table-of-contents))
 
