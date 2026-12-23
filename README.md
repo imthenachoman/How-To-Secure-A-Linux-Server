@@ -2200,6 +2200,7 @@ Fail2ban monitors the logs of your applications (like SSH and Apache) to detect 
 - https://blog.vigilcode.com/2011/05/ufw-with-fail2ban-quick-secure-setup-part-ii/
 - https://dodwell.us/security/ufw-fail2ban-portscan.html
 - https://www.howtoforge.com/community/threads/fail2ban-and-ufw-on-debian.77261/
+- [Fail2ban does not secure SSH, and its own README says so](https://secure-os.org/articles/fail2ban-ssh/) - what fail2ban can and cannot protect against, based on the project's own README, and what the project says to use instead (public key or two-factor authentication)
 
 #### Steps
 
